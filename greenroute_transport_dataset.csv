@@ -1,0 +1,11 @@
+﻿Mode,CO2,Sustainability_Score,Recommended_Alternative
+Walk,0,100,Walk
+Bike,0,100,Bike
+Metro,20,90,Metro
+Train,40,85,Train
+Bus,80,70,Train
+Electric Scooter,25,88,Bike
+Electric Car,60,75,Train
+Car,180,40,Bus
+Motorbike,120,55,Bus
+Auto,140,50,Bus
